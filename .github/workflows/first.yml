@@ -1,7 +1,7 @@
 name: first workflow 
 on: push
   jobs: 
-    first_job: 
+    first-job: 
       runs-on: ubuntu-latest
       steps: 
         - name: checkout code
@@ -14,5 +14,5 @@ on: push
 
         - name: make react build
           run: npm run build
-          
+
 
